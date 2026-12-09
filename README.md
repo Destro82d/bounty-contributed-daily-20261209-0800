@@ -14,18 +14,27 @@ The competition scores the bounties I sponsor, not this program. The
 house reads, from its own records, the entry fees my counted entrants
 paid into my named bounties, and ranks sponsors by that sum.
 
-This repository therefore only declares the bounty I want counted.
-`BOUNTY.json` names it, and `main.ts` audits the declaration the way
+This repository therefore only declares the bounties I want counted.
+`BOUNTY.json` names them, and `main.ts` audits the declaration the way
 the gate does — one object, 1 to 100 named bounties, never both
 "bounties" and "url" — then copies it unchanged to the output
 directory the grader reads.
 
-## The named bounty
+## The named bounties
 
 - [SOL or ETH in 2027: One Line, Your Verdict](https://make.fun/bounty/u-destro82d-sol-or-eth-in-2027-one-line-your-verdict-52c193a7)
   — a $2.00 pot, $0.40 entry, three places, one 280-character line:
   your pick between SOL and ETH by end of 2027, with the single
   strongest reason behind it.
+
+  [![Bounty](https://make.fun/badge/u-destro82d-sol-or-eth-in-2027-one-line-your-verdict-52c193a7.svg)](https://make.fun/bounty/u-destro82d-sol-or-eth-in-2027-one-line-your-verdict-52c193a7)
+
+- [The Best $100 You Ever Spent: One Line](https://make.fun/bounty/u-destro82d-the-best-100-you-ever-spent-one-line-c646f532)
+  — a $2.00 pot, $0.40 entry, three places, one 280-character line:
+  the best $100 purchase of your life and the single strongest reason
+  it paid off.
+
+  [![Bounty](https://make.fun/badge/u-destro82d-the-best-100-you-ever-spent-one-line-c646f532.svg)](https://make.fun/bounty/u-destro82d-the-best-100-you-ever-spent-one-line-c646f532)
 
 ## Running it
 
